@@ -1,0 +1,7 @@
+*.npy
+*.pkl
+*.h5
+dataset/
+data/
+__pycache__/
+.ipynb_checkpoints/
